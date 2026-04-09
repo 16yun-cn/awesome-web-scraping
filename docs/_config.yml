@@ -1,0 +1,8 @@
+title: Awesome Web Scraping (中文)
+description: 中文 Web Scraping 生态综述与项目比较
+theme: minima
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-feed
